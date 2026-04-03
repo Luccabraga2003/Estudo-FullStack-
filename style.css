@@ -1,0 +1,57 @@
+h1, h2
+{
+    color:rgb(0, 0, 0);
+    text-align: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+h1
+{
+    font-family: "Cinzel", serif;
+    font-size: 50px;
+    font-weight: 500;
+}
+
+h2
+{
+    font-size: 35px;
+}
+
+
+body, main
+{
+    background-color: rgb(118, 127, 255)
+}
+
+
+p 
+{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 25px;
+    
+}
+
+div
+{
+    text-align: center;
+}
+
+
+
+#Links
+{
+    background-color: rgb(255, 255, 255);
+    text-align: right;
+    font-size: 30px;
+}
+
+pre
+{
+    font-size: 20px;
+    word-spacing: 180px;
+    font-family:V Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+

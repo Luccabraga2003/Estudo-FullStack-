@@ -1,0 +1,44 @@
+:root
+{
+     font-family: "Alice", serif;
+     line-height: 150%;
+}
+
+body
+{
+    text-align: left;
+    font-size: 20px;
+    background-image: url(Imagens_Receita/bg-image.png);
+    background-color: rgb(168, 138, 93);
+    background-size: cover;
+}
+
+#page
+{
+    box-sizing: border-box;
+    width: 800px;
+    padding: 24px;
+    background-color: #F0E8C2;
+    border-radius: 24px;
+    margin: 48px auto;
+}
+
+h1
+{
+    line-height: 140%;
+    font-size: 40px;
+}
+
+img
+{
+    width: 700px;
+    height: px;
+    border-radius: 32px;
+    display: block;
+    margin: 0 auto;
+}
+
+
+
+
+
